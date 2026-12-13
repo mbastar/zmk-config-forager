@@ -14,7 +14,7 @@
  * C+V combo and on NAV/SYM. The ARROW layer was a trial and was not ported.
  * No trackpad, so no TOUCH layer and no mouse keys.
  *
- * HRM TUNING LOG: internal-systems/infrastructure/keyboards/toucan2/hrm-tuning.md
+ * HRM TUNING LOG: knowledge/wiki/topics/toucan2-hrm-tuning.md
  *   in the vault — the verified hold-tap model, the tests, and what is deferred.
  */
 
